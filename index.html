@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galeria de Fotos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-white text-gray-900 flex flex-col">
+    <header class="bg-gray-900 text-white">
+      <div class="max-w-6xl mx-auto px-4 py-6">
+        <h1 class="text-2xl sm:text-3xl font-semibold text-center">Galeria de Fotos</h1>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-6xl mx-auto px-4 py-8">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="relative flex-1">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Pesquisar fotos por nome..."
+              class="w-full rounded-lg border border-gray-300 px-4 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+            <button
+              id="searchButton"
+              aria-label="Pesquisar"
+              class="absolute right-1 top-1.5 rounded-md p-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 transition"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                <path fill-rule="evenodd" d="M10 2a8 8 0 105.293 14.293l4.207 4.207a1 1 0 001.414-1.414l-4.207-4.207A8 8 0 0010 2zm-6 8a6 6 0 1110.392 3.992.997.997 0 00-.145.145A6 6 0 014 10z" clip-rule="evenodd"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="gallery" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+
+        <p id="noResults" class="hidden text-center text-gray-600 mt-8">Nenhuma foto encontrada</p>
+      </section>
+    </main>
+
+    <footer class="bg-gray-100">
+      <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-gray-700">
+        © 2026 Galeria de Fotos. Todos os direitos reservados.
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
+
